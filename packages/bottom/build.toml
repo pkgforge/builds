@@ -9,8 +9,8 @@ reason = "upstream ships riscv64 as gnu-linked only; soar needs static musl"
 
 [source]
 git     = "https://github.com/ClementTsang/bottom"
-commit  = "4b6a033f430728a882c40588cd96499ed550a3f1"
-version = "0.15.0"
+commit  = "de5fbae70019ddedbc97055070fadb31fa08e435"
+version = "0.16.1"
 
 [build]
 image = "ghcr.io/rust-cross/cargo-zigbuild@sha256:b8364c2c60cdcc9b95c402d17654bff517410926a35678bd89dd924b8158d6ae"
